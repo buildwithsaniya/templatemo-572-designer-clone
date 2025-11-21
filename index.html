@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Designer Replica</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/white-logo.png" alt="">
+            </a>
+            
+            <button class="navbar-toggler bg-white" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Homepage</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="explore.html">Explore Work</a></li>
+                    <li class="nav-item"><a class="nav-link" href="trending.html">Trending</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="main-banner change-name">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="header-text">
+                        <h6>We Provide Everything</h6>
+                        <h1>Interior</h1>
+                        <h2>Designer</h2>
+                        <div class="white-button">
+                            <a href="#">Discover More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="search-form">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <form id="search-form" name="gs" method="submit" role="search" action="#">
+                        <div class="row">
+                            <div class="col-lg-3">
+                                <fieldset>
+                                    <label for="searchTitle" class="form-label">Search Work by Title</label>
+                                    <input type="text" name="searchTitle" class="searchText" placeholder="Type any work title..." autocomplete="on" required>
+                                </fieldset>
+                            </div>
+                            <div class="col-lg-3">
+                                <fieldset>
+                                    <label for="chooseCategory" class="form-label">Choose Category</label>
+                                    <select name="chooseCategory" class="form-select" aria-label="Default select example" id="chooseCategory">
+                                        <option selected>Choose category</option>
+                                        <option value="1">Architecture</option>
+                                        <option value="2">Interior</option>
+                                        <option value="3">Exterior</option>
+                                    </select>
+                                </fieldset>
+                            </div>
+                            <div class="col-lg-3">
+                                <fieldset>
+                                    <label for="choosePrice" class="form-label">Price Range</label>
+                                    <select name="choosePrice" class="form-select" aria-label="Default select example" id="choosePrice">
+                                        <option selected>Choose price</option>
+                                        <option value="100">$100 - $200</option>
+                                        <option value="250">$250 - $500</option>
+                                        <option value="500">$500 - $1000</option>
+                                    </select>
+                                </fieldset>
+                            </div>
+                            <div class="col-lg-3">
+                                <fieldset>
+                                    <label for="choosePlan" class="form-label">Pick a Plan</label>
+                                    <select name="choosePlan" class="form-select" aria-label="Default select example" id="choosePlan">
+                                        <option selected>Choose plan</option>
+                                        <option value="standard">Standard</option>
+                                        <option value="pro">Professional</option>
+                                        <option value="golden">Golden</option>
+                                    </select>
+                                </fieldset>
+                            </div>
+                            <div class="col-lg-12">
+                                <fieldset>
+                                    <button class="main-button">Search Now</button>
+                                </fieldset>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="explore-work" id="explore">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section-heading">
+                        <h2>Explore Some Of Our Latest <br> <em>Interior Design Work.</em></h2>
+                    </div>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-6">
+                    <div class="left-image">
+                        <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1000&auto=format&fit=crop" alt="Interior Design">
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 align-self-center">
+                    <div class="right-list">
+                        <ul>
+                            <li>
+                                <h4>Interior Design</h4>
+                                <div class="meta-line">
+                                    <span class="date"><i class="fa-regular fa-calendar"></i> Jan 22, 2025</span>
+                                    <a href="https://share.google/8z3c93h6vpWwS4z7b" class="project-link">Triton Restaurant <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                                <div class="desc-line">
+                                    <span class="location"><i class="fa-solid fa-location-dot"></i> Ahemdabad, Gujarat</span>
+                                    <p>A Santorini & Multi-Cuisine Experiential Dining SBR</p>
+                                </div>
+                            </li>
+
+                            <li>
+                                <h4>Building & Developing</h4>
+                                <div class="meta-line">
+                                    <span class="date"><i class="fa-regular fa-calendar"></i> Jan 20, 2025</span>
+                                    <a href="#" class="project-link">Home Land Port Canaveral Suites <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                                <div class="desc-line">
+                                    <span class="location"><i class="fa-solid fa-location-dot"></i> Ahemdabad, Gujarat</span>
+                                    <p>"Contemporary dining space blending warm lighting, natural textures, and elegant seating for a cozy yet premium experience."</p>
+                                </div>
+                            </li>
+
+                            <li>
+                                <h4>Giving Your Brand Power</h4>
+                                <div class="meta-line">
+                                    <span class="date"><i class="fa-regular fa-calendar"></i> Jan 18, 2022</span>
+                                    <a href="#" class="project-link">Hallendale Beach Motel Design <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                                <div class="desc-line">
+                                    <span class="location"><i class="fa-solid fa-location-dot"></i>Mumbai, Maharastra</span>
+                                    <p>"Modern façade with sleek lines, ambient outdoor lighting, and greenery that enhances curb appeal and guest attraction."</p>
+                                </div>
+                            </li>
+
+                             <li>
+                                <h4>Boost Up Your Style</h4>
+                                <div class="meta-line">
+                                    <span class="date"><i class="fa-regular fa-calendar"></i> Jan 15, 2022</span>
+                                    <a href="#" class="project-link">Interior for Marina Beach Resort <i class="fa-solid fa-arrow-right"></i></a>
+                                </div>
+                                <div class="desc-line">
+                                    <span class="location"><i class="fa-solid fa-location-dot"></i> Rajkot, Gujarat</span>
+                                    <p>"A chic café layout designed with soft pastels, rustic wood, and modern accents to create an inviting hangout vibe."</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="whats-trending" id="trending">
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-lg-6 align-self-center">
+                    <div class="left-content">
+                        <div class="section-heading">
+                            <h2>Check Out Whats Trending In <br> <em>Our Interior Work</em></h2>
+                        </div>
+                        <p>"Where modern style meets effortless comfort—our designs blend clean lines, warm tones, and smart details to create spaces that feel fresh, elegant, and uniquely yours."</p>
+                        <div class="primary-button">
+                            <a href="#">Discover More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 offset-lg-1">
+                    <div class="right-image">
+                        <div class="thumb">
+                            <img src="assets/corner-sofa.jpg" alt="Blue Chair">
+                        </div>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-us" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 p-0"> 
+                    <div class="left-form">
+                        <form id="contact" action="" method="post">
+                            <div class="row">
+                                <div class="col-lg-12">
+                                    <div class="section-heading">
+                                        <h2>Don't Be Hesitated <br> <em>Talk To Us</em> Now!</h2>
+                                    </div>
+                                </div>
+                                <div class="col-lg-6">
+                                    <fieldset>
+                                        <input type="text" name="first-name" id="first-name" placeholder="First Name*" autocomplete="on" required>
+                                    </fieldset>
+                                </div>
+                                <div class="col-lg-6">
+                                    <fieldset>
+                                        <input type="text" name="last-name" id="last-name" placeholder="Last Name*" autocomplete="on" required>
+                                    </fieldset>
+                                </div>
+                                <div class="col-lg-6">
+                                    <fieldset>
+                                        <input type="email" name="email" id="email" pattern="[^ @]*@[^ @]*" placeholder="Your Email" required="">
+                                    </fieldset>
+                                </div>
+                                <div class="col-lg-6">
+                                    <fieldset>
+                                        <input type="text" name="subject" id="subject" placeholder="Subject*" autocomplete="on">
+                                    </fieldset>
+                                </div>
+                                <div class="col-lg-12">
+                                    <fieldset>
+                                        <textarea name="message" id="message" placeholder="Message" ></textarea>
+                                    </fieldset>
+                                </div>
+                                <div class="col-lg-12">
+                                    <fieldset>
+                                        <button type="submit" id="form-submit" class="main-button">Send Message</button>
+                                    </fieldset>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6 p-0">
+                    <div class="right-map">
+                        <div id="map">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3723.9534012554725!2d70.79321631476296!3d22.303894985321173!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3959ca26adf19c33%3A0x8c45d5c5b6e6b5a7!2sRajkot%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1700000000000" width="100%" height="542px" frameborder="0" style="border:0" allowfullscreen=""></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4">
+                    <div class="about-widget">
+                        <a href="index.html">
+                            <img src="assets/white-logo.png" alt="Designer Logo" style="filter: invert(1); max-width: 150px;">
+                        </a>
+                        <p class="mt-4">"Designing spaces, shaping lifestyles.</p>
+                        
+                        <div class="copyright-text">
+                            <p>Copyright © 2025 Designer Co., Ltd. <br> All Rights Reserved.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-7 offset-lg-1">
+                    <div class="row">
+                        <div class="col-lg-4">
+                            <h4>Our Location</h4>
+                            <ul>
+                                <li>Rajkot, Gujarat</li>
+                                <li>FL 3xx xxx, Gujarat - India</li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-4">
+                            <h4>Customer Care</h4>
+                            <ul>
+                                <li><a href="#">010-020-0340</a></li>
+                                <li><a href="#">090-080-0760</a></li>
+                                <li><a href="#">info@company.com</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-lg-4">
+                            <h4>Follow Us</h4>
+                            <ul class="social-icons">
+                                <li><a href="#"><i class="fa-brands fa-facebook"></i> Facebook</a></li>
+                                <li><a href="#"><i class="fa-brands fa-twitter"></i> Twitter</a></li>
+                                <li><a href="#"><i class="fa-brands fa-linkedin"></i> Linkedin</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="subscribe-newsletters">
+                                <div class="row">
+                                    <div class="col-lg-12">
+                                        <h4>Subscribe To Our Newsletter</h4>
+                                    </div>
+                                    <div class="col-lg-12">
+                                        <form id="subscribe" action="" method="get">
+                                            <div class="row">
+                                                <div class="col-lg-10">
+                                                    <fieldset>
+                                                        <input name="email" type="text" id="email" pattern="[^ @]*@[^ @]*" placeholder="Type your email..." required="">
+                                                    </fieldset>
+                                                </div>
+                                                <div class="col-lg-2">
+                                                    <fieldset>
+                                                        <button type="submit" id="form-submit" class="main-button"><i class="fa fa-paper-plane"></i></button>
+                                                    </fieldset>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        window.onscroll = function() {
+            var header = document.querySelector('.navbar');
+            if (header) {
+                if (window.pageYOffset > 100) {
+                    header.classList.add("background-header");
+                } else {
+                    header.classList.remove("background-header");
+                }
+            }
+        };
+    </script>
+</body>
+</html>

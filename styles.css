@@ -1,0 +1,1705 @@
+/* --- GLOBAL STYLES --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Custom Red Color Variable */
+:root {
+    --primary-red: #ff5353;
+}
+
+.text-custom-red {
+    color: var(--primary-red);
+}
+
+.btn-custom {
+    background-color: #fff;
+    color: var(--primary-red);
+    padding: 10px 30px;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+.btn-custom:hover {
+    background-color: var(--primary-red);
+    color: #fff;
+}
+
+/* --- NAVBAR --- */
+.navbar {
+    padding: 20px 0;
+    background-color: transparent !important; /* Transparent background */
+    position: absolute; /* Sit on top of the image */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: none;
+    box-shadow: none;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: #fff !important;
+    font-size: 1.5rem;
+}
+
+/* Styling for all navigation links */
+.nav-link {
+    color: #fff !important; /* White text for non-active links */
+    font-weight: 500;
+    font-size: 15px; /* Adjust font size to match image */
+    margin-left: 10px;
+    padding: 10px 25px !important; /* Bigger padding creates the button shape */
+    border-radius: 5px; /* Rounded corners like the image */
+    transition: all 0.3s ease; /* Smooth animation */
+}
+
+/* Styling for the ACTIVE link (The White Button) */
+.nav-link.active {
+    background-color: #fff !important; /* White Background */
+    color: var(--primary-red) !important; /* Red Text */
+}
+
+/* Optional: Make hover look like the active button too */
+.nav-link:hover {
+    background-color: #fff !important;
+    color: var(--primary-red) !important;
+}
+
+/* --- MAIN BANNER SECTION STYLING --- */
+.main-banner {
+    height: 837px; 
+    position: relative;
+    padding: 0;
+    margin-top: 0; /* CHANGED: Set to 0 so it starts at the very top */
+
+    /* Ensure this path is correct for your file */
+    background-image: url('assets/main-banner-bg.jpg'); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    
+    /* Flexbox for centering text */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+/* Pseudo-element for the dark overlay */
+.main-banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Transparency of the dark overlay */
+    z-index: 1; 
+}
+
+.main-banner .container {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* Pseudo-element for the dark, semi-transparent overlay */
+.main-banner::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4); /* Dark overlay color, adjust opacity as needed */
+    z-index: 1; /* Place overlay above background image but below content */
+}
+
+.main-banner .container {
+    position: relative; /* Keep container content above the overlay */
+    z-index: 2; /* Ensure content is above the overlay */
+    width: 100%; /* Take full width of parent */
+    max-width: 1200px; /* Optional: Constrain max width for content */
+    padding: 0 15px; /* Add some padding */
+}
+
+.main-banner .header-text {
+    color: #ffffff; /* White text color */
+    /* Remove absolute positioning and transform here as flexbox handles centering */
+}
+
+.main-banner h6 {
+    font-size: 16px;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 20px;
+    opacity: 0.7;
+}
+
+.main-banner h1,
+.main-banner h2 {
+    font-size: 80px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 0;
+    text-transform: uppercase;
+}
+
+.main-banner h2 {
+    margin-top: 10px;
+    margin-bottom: 30px;
+}
+
+/* --- WHITE BUTTON STYLING (Used in Banner) --- */
+.white-button a {
+    display: inline-block;
+    background-color: #fff; /* White background */
+    color: #1e1e1e; /* Dark text color */
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: all 0.3s;
+    text-decoration: none; /* Remove default underline */
+}
+
+.white-button a:hover {
+    background-color: #f0f0f0; /* Slight hover effect */
+}
+
+/* --- ABOUT SECTION --- */
+.about-section {
+    background-color: #393939; /* Dark grey background */
+    color: white;
+    padding: 80px 0;
+    text-align: center;
+    position: relative;
+}
+
+.about-section::before {
+    content: '';
+    /* Placeholder for the lamp image in background */
+    position: absolute;
+    top: 0; right: 0; bottom: 0; left: 0;
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+.about-title {
+    font-size: 3rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.about-text {
+    max-width: 700px;
+    margin: 0 auto 60px auto;
+    color: #bbb;
+}
+
+/* --- FEATURE CARDS --- */
+.feature-card {
+    background: white;
+    color: #333;
+    padding: 40px 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    transition: transform 0.3s;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    color: var(--primary-red);
+    margin-bottom: 20px;
+}
+
+.feature-title {
+    font-weight: 700;
+    margin: 0;
+}
+/* --- SEARCH FORM SECTION --- */
+
+.search-form {
+    margin-top: -140px; /* Pulls the form up to overlap the banner */
+    position: relative;
+    z-index: 10; /* Ensures it sits on top of the banner */
+    padding-bottom: 0;
+}
+
+#search-form {
+    background-color: #fff;
+    padding: 60px; /* Exact padding from screenshot */
+    border-radius: 20px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+}
+
+/* Labels */
+#search-form label {
+    font-size: 15px;
+    font-weight: 700;
+    color: #2a2a2a;
+    margin-bottom: 10px;
+    display: block;
+}
+
+/* Inputs and Selects */
+#search-form input,
+#search-form select {
+    color: #7a7a7a;
+    font-size: 14px;
+    border: none;
+    border-bottom: 1px solid #eee; /* Underline style usually seen in this design */
+    background-color: transparent;
+    border-radius: 0;
+    width: 100%;
+    height: 40px;
+    margin-bottom: 30px;
+    padding-left: 0;
+}
+
+/* Focus state for inputs */
+#search-form input:focus,
+#search-form select:focus {
+    outline: none;
+    box-shadow: none;
+    border-bottom: 1px solid var(--primary-red);
+}
+
+/* The Big Search Button */
+#search-form button.main-button {
+    font-size: 15px;
+    color: #fff;
+    background-color: var(--primary-red);
+    width: 100%;
+    height: 50px;
+    display: inline-block;
+    text-align: center;
+    line-height: 50px; /* Center text vertically */
+    font-weight: 600;
+    border-radius: 25px;
+    border: none;
+    text-transform: uppercase;
+    transition: all 0.3s;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+#search-form button.main-button:hover {
+    background-color: #333; /* Dark color on hover */
+}
+/* --- EXPLORE WORK SECTION --- */
+
+.explore-work {
+    margin-top: 0px;
+    padding-top: 80px; 
+    padding-bottom: 80px;
+    background-color: #fff;
+}
+
+.section-heading {
+    margin-bottom: 60px;
+    text-align: left; /* Aligns title to left as per image */
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #2a2a2a;
+    line-height: 40px;
+}
+
+.section-heading h2 em {
+    font-style: normal;
+    color: var(--primary-red);
+}
+
+/* Left Image Styling */
+.explore-work .left-image img {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    /* Make the image look large and square-ish */
+    aspect-ratio: 1/1; 
+    object-fit: cover;
+}
+
+/* Right Side List Styling */
+.right-list ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.right-list ul li {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #eee; /* Adds separator lines */
+    padding-bottom: 20px;
+}
+
+.right-list ul li:last-child {
+    border-bottom: none;
+}
+
+/* Category Title (e.g. Interior Design) */
+.right-list h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #2a2a2a;
+    margin-bottom: 10px;
+}
+
+/* Meta Line (Date & Link) */
+.right-list .meta-line {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+    flex-wrap: wrap; /* Allows wrapping on small screens */
+}
+
+.right-list .date {
+    font-size: 13px;
+    color: #aaa;
+    margin-right: 20px;
+}
+
+.right-list .date i {
+    margin-right: 5px;
+}
+
+.right-list .project-link {
+    font-size: 14px;
+    font-weight: 600;
+    color: #2a2a2a;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.right-list .project-link:hover {
+    color: var(--primary-red);
+}
+
+/* Description Line (Location & Text) */
+.right-list .desc-line {
+    display: flex;
+    flex-direction: column;
+}
+
+.right-list .location {
+    font-size: 13px;
+    color: #aaa;
+    margin-bottom: 5px;
+}
+
+.right-list .location i {
+    margin-right: 5px;
+    color: var(--primary-red);
+}
+
+.right-list p {
+    font-size: 13px;
+    color: #7a7a7a;
+    line-height: 22px;
+    margin: 0;
+}
+/* --- WHAT'S TRENDING SECTION --- */
+
+.whats-trending {
+    padding: 120px 0;
+    background-color: #fff;
+    overflow-x: hidden; /* Prevents scrollbar if images stick out too far */
+}
+
+/* Fluid Container Width */
+.whats-trending .container-fluid {
+    max-width: 1600px; /* Restricts width slightly so it's not full-full screen */
+    padding-left: 60px;
+    padding-right: 60px;
+}
+
+/* LEFT SIDE TEXT */
+.whats-trending .left-content {
+    margin-right: 30px;
+}
+
+.whats-trending .section-heading {
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.whats-trending .section-heading h2 {
+    font-size: 34px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #2a2a2a;
+    line-height: 50px;
+}
+
+.whats-trending .section-heading h2 em {
+    font-style: normal;
+    color: var(--primary-red);
+}
+
+.whats-trending p {
+    font-size: 15px;
+    color: #7a7a7a;
+    line-height: 28px;
+    margin-bottom: 40px;
+}
+
+/* BUTTON STYLE */
+.whats-trending .primary-button a {
+    display: inline-block;
+    background-color: var(--primary-red);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 30px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.3s;
+}
+
+.whats-trending .primary-button a:hover {
+    background-color: #333;
+}
+
+/* --- RIGHT SIDE IMAGE MAGIC --- */
+
+.whats-trending .right-image {
+    position: relative; /* Essential for absolute positioning of the second image */
+    z-index: 2; /* Keeps the main image on top */
+}
+
+/* The Main Image (Blue Chair) */
+.whats-trending .right-image img {
+    max-width: 370px; /* Fixed width as per screenshot */
+    height: 500px;    /* Fixed height as per screenshot */
+    object-fit: cover;
+    border-radius: 5px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+}
+
+/* The Second Image (Kitchen) using ::after */
+.whats-trending .right-image::after {
+    content: '';
+    position: absolute;
+    top: 60px;  /* Push it down slightly */
+    left: 260px; /* Push it to the right of the main image */
+    width: 440px; /* Dimensions from your inspector screenshot */
+    height: 300px; /* Dimensions from your inspector screenshot */
+    
+    /* Background Image URL for the Kitchen */
+    background-image: url('https://images.unsplash.com/photo-1556911220-e8db6e68899f?q=80&w=600&auto=format&fit=crop');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 5px;
+    z-index: -1; /* Places it BEHIND the main image */
+}
+
+/* Responsive: Hide the overlapping image on small screens */
+@media (max-width: 991px) {
+    .whats-trending .container-fluid {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .whats-trending .left-content {
+        margin-right: 0;
+        margin-bottom: 40px;
+    }
+    .whats-trending .right-image img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+    .whats-trending .right-image::after {
+        display: none; /* Hide complex layout on mobile */
+    }
+}
+/* --- CONTACT US SECTION --- */
+
+.contact-us {
+    margin-top: 0px;
+    padding: 120px 0px;
+    /* Section Background Image */
+    background-image: url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?q=80&w=1920&auto=format&fit=crop');
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* Left Form Container */
+.contact-us .left-form {
+    background-color: #fff;
+    padding: 60px;
+    border-top-left-radius: 20px; /* Rounded corners on the left only */
+    border-bottom-left-radius: 20px;
+}
+
+/* Heading Styles */
+.contact-us .section-heading h2 {
+    font-size: 30px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #2a2a2a;
+    margin-bottom: 40px;
+}
+
+.contact-us .section-heading h2 em {
+    font-style: normal;
+    color: var(--primary-red); /* Red text for "Talk To Us" */
+}
+
+/* Input & Textarea Styles */
+.contact-us input,
+.contact-us textarea {
+    width: 100%;
+    height: 46px;
+    background-color: #f4f4f4;
+    border: none;
+    border-radius: 5px;
+    padding: 0px 15px;
+    font-size: 14px;
+    color: #7a7a7a;
+    margin-bottom: 30px;
+    outline: none;
+}
+
+.contact-us textarea {
+    height: 150px;
+    padding-top: 15px;
+    resize: none;
+}
+
+.contact-us input:focus,
+.contact-us textarea:focus {
+    border: 1px solid var(--primary-red);
+}
+
+/* Button Styles */
+.contact-us button.main-button {
+    width: 100%;
+    height: 50px;
+    background-color: var(--primary-red);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.contact-us button.main-button:hover {
+    background-color: #333;
+}
+
+/* Right Map Container */
+.contact-us .right-map {
+    height: 100%;
+}
+
+.contact-us #map iframe {
+    border-top-right-radius: 20px; /* Rounded corners on the right only */
+    border-bottom-right-radius: 20px;
+    height: 100%;
+    min-height: 540px; /* Matches form height */
+}
+
+/* Responsive Adjustments */
+@media (max-width: 991px) {
+    .contact-us .left-form {
+        border-radius: 20px 20px 0 0;
+        padding: 30px;
+    }
+    .contact-us #map iframe {
+        border-radius: 0 0 20px 20px;
+        min-height: 300px;
+    }
+}
+/* --- FOOTER SECTION --- */
+
+footer {
+    margin-top: 120px; /* Matches the margin seen in your inspector */
+    padding-bottom: 80px;
+    background-color: #fff;
+}
+
+/* Text Typography */
+footer p {
+    font-size: 14px;
+    line-height: 26px;
+    color: #7a7a7a;
+}
+
+footer h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #2a2a2a;
+    margin-bottom: 25px;
+    text-transform: capitalize;
+}
+
+/* Link Lists */
+footer ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+footer ul li {
+    display: block;
+    margin-bottom: 12px;
+    font-size: 14px;
+    color: #7a7a7a;
+}
+
+footer ul li a {
+    text-decoration: none;
+    color: #7a7a7a;
+    transition: all 0.3s;
+}
+
+footer ul li a:hover {
+    color: var(--primary-red);
+}
+
+/* Social Icons alignment */
+footer .social-icons li {
+    margin-bottom: 10px;
+}
+footer .social-icons li i {
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+}
+
+/* Copyright Text */
+footer .copyright-text {
+    margin-top: 60px;
+}
+
+footer .copyright-text a {
+    color: var(--primary-red);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Newsletter Section */
+footer .subscribe-newsletters {
+    margin-top: 40px;
+    border-top: 1px solid #eee;
+    padding-top: 40px;
+}
+
+/* Newsletter Input */
+footer input {
+    width: 100%;
+    height: 46px;
+    border: none;
+    background-color: #f4f4f4;
+    padding: 0 20px;
+    border-radius: 23px; /* Pill shape */
+    font-size: 14px;
+    color: #7a7a7a;
+    outline: none;
+}
+
+/* Newsletter Button */
+footer button.main-button {
+    width: 46px;
+    height: 46px;
+    display: inline-block;
+    text-align: center;
+    line-height: 46px;
+    background-color: var(--primary-red);
+    color: #fff;
+    border-radius: 50%; /* Circle shape */
+    border: none;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+footer button.main-button:hover {
+    background-color: #333;
+}
+/* --- CONTACT PAGE STYLING --- */
+
+/* Section Spacing */
+.contact-us-page {
+    padding: 100px 0;
+    background-color: #f9f9f9; /* Subtle background to make white cards pop */
+}
+
+/* 1. The Form Card */
+.contact-form-card {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.05); /* Soft elegant shadow */
+    margin-bottom: 30px;
+}
+
+/* Form Heading adjustment */
+.contact-form-card .section-heading {
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.contact-form-card input,
+.contact-form-card textarea {
+    background-color: #f4f4f4;
+    border: 1px solid transparent;
+    border-radius: 10px; /* Softer corners */
+    padding: 12px 20px;
+    margin-bottom: 25px;
+    transition: all 0.3s;
+}
+
+.contact-form-card input:focus,
+.contact-form-card textarea:focus {
+    background-color: #fff;
+    border-color: var(--primary-red);
+    box-shadow: 0px 5px 15px rgba(255, 83, 83, 0.1);
+}
+
+/* 2. The Right Side Info Cards */
+.info-card-container {
+    padding-left: 20px;
+}
+
+.info-card {
+    background-color: var(--primary-red);
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    display: flex; /* Makes Icon and Text sit side-by-side */
+    align-items: center;
+    color: #fff;
+    box-shadow: 0px 10px 20px rgba(255, 83, 83, 0.2); /* Glowing red shadow */
+    transition: all 0.3s ease;
+    cursor: default;
+}
+
+/* Hover Effect: Lifts up */
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 15px 30px rgba(255, 83, 83, 0.35);
+}
+
+/* Icon styling inside the card */
+.info-card .icon-box {
+    width: 60px;
+    height: 60px;
+    background-color: rgba(255, 255, 255, 0.2); /* Semi-transparent white circle */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-right: 20px;
+    flex-shrink: 0; /* Prevents icon from shrinking */
+}
+
+.info-card .text-box h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #fff;
+}
+
+.info-card .text-box p {
+    font-size: 14px;
+    margin: 0;
+    opacity: 0.9;
+    color: #fff;
+}
+
+.info-card .text-box p a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+    .info-card-container {
+        padding-left: 0;
+        margin-top: 20px;
+    }
+    .contact-form-card {
+        padding: 30px;
+    }
+}
+/* --- GLOBAL STYLES --- */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Custom Red Color Variable */
+:root {
+    --primary-red: #ff5353;
+}
+
+.text-custom-red {
+    color: var(--primary-red);
+}
+
+/* --- NAVBAR & SCROLL EFFECT --- */
+.navbar {
+    padding: 20px 0;
+    background-color: transparent !important;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: none;
+    box-shadow: none;
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: #fff !important;
+    font-size: 1.5rem;
+}
+
+.nav-link {
+    color: #fff !important;
+    font-weight: 500;
+    font-size: 15px;
+    margin-left: 10px;
+    padding: 10px 25px !important;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.nav-link.active, .nav-link:hover {
+    background-color: #fff !important;
+    color: var(--primary-red) !important;
+}
+
+/* Scrolled State (Added by JS) */
+.background-header {
+    background-color: #2a2a2a !important; /* Dark background */
+    position: fixed !important;
+    top: 0;
+    width: 100%;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.1);
+    animation: slideDown 0.5s ease;
+    padding: 10px 0;
+}
+
+@keyframes slideDown {
+    0% { transform: translateY(-100%); }
+    100% { transform: translateY(0); }
+}
+
+/* --- PAGE BANNER (Top Image) --- */
+.page-banner {
+    padding: 180px 0px;
+    background-image: url('assets/banner-page-contact.jpg');
+    background-position: center center;
+    background-size: cover;
+    text-align: center;
+    color: #fff;
+    position: relative;
+}
+
+.page-banner::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.5); /* Dark Overlay */
+}
+
+.page-banner .container {
+    position: relative;
+    z-index: 2;
+}
+
+.page-banner h2 {
+    font-size: 50px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.page-banner p {
+    color: #fff;
+    font-size: 15px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* --- MAP SECTION --- */
+.contact-page-map {
+    margin-top: 120px; /* The neat gap you requested */
+    margin-bottom: 0px;
+}
+
+/* --- CONTACT CONTENT SECTION --- */
+.contact-us-page {
+    padding: 100px 0;
+}
+
+/* Section Headings */
+.section-heading h2 {
+    font-size: 30px;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #2a2a2a;
+    margin-bottom: 40px;
+    line-height: 40px;
+}
+
+.section-heading h2 em {
+    font-style: normal;
+}
+
+/* Form Container */
+.contact-form-box {
+    margin-right: 30px;
+}
+
+/* Form Inputs */
+.contact-form-box input,
+.contact-form-box textarea {
+    width: 100%;
+    height: 46px;
+    background-color: #f4f4f4;
+    border: none;
+    border-radius: 5px;
+    padding: 0px 15px;
+    font-size: 14px;
+    color: #7a7a7a;
+    margin-bottom: 30px;
+    outline: none;
+}
+
+.contact-form-box textarea {
+    height: 150px;
+    padding-top: 15px;
+    resize: none;
+}
+
+.contact-form-box input:focus,
+.contact-form-box textarea:focus {
+    border: 1px solid var(--primary-red);
+}
+
+.contact-form-box button.main-button {
+    width: 100%;
+    height: 50px;
+    background-color: var(--primary-red);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.contact-form-box button.main-button:hover {
+    background-color: #333;
+}
+
+/* --- RED INFO CARDS --- */
+.info-card {
+    background-color: var(--primary-red);
+    padding: 30px;
+    border-radius: 10px;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 24px;
+    box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+}
+
+.info-card .icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+    color: #fff;
+}
+
+.info-card h4 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.info-card p, .info-card p a {
+    color: #fff;
+    font-size: 15px;
+    text-decoration: none;
+    margin: 0;
+}
+
+/* --- FOOTER SECTION --- */
+footer {
+    margin-top: 80px;
+    padding-bottom: 80px;
+    background-color: #fff;
+    padding-top: 80px;
+    border-top: 1px solid #eee;
+}
+
+footer p {
+    font-size: 14px;
+    line-height: 26px;
+    color: #7a7a7a;
+}
+
+footer h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #2a2a2a;
+    margin-bottom: 25px;
+}
+
+footer ul {
+    padding: 0; margin: 0; list-style: none;
+}
+
+footer ul li {
+    display: block; margin-bottom: 12px; font-size: 14px; color: #7a7a7a;
+}
+
+footer ul li a {
+    text-decoration: none; color: #7a7a7a; transition: all 0.3s;
+}
+
+footer ul li a:hover {
+    color: var(--primary-red);
+}
+
+footer .social-icons li { margin-bottom: 10px; }
+footer .social-icons li i { margin-right: 10px; width: 20px; text-align: center; }
+
+footer .copyright-text { margin-top: 60px; }
+footer .copyright-text a { color: var(--primary-red); text-decoration: none; font-weight: 600; }
+
+/* Newsletter */
+footer .subscribe-newsletters {
+    margin-top: 40px;
+    border-top: 1px solid #eee;
+    padding-top: 40px;
+}
+
+footer input {
+    width: 100%; height: 46px; border: none; background-color: #f4f4f4;
+    padding: 0 20px; border-radius: 23px; font-size: 14px; color: #7a7a7a; outline: none;
+}
+
+footer button.main-button {
+    width: 46px; height: 46px; display: inline-block; text-align: center;
+    line-height: 46px; background-color: var(--primary-red); color: #fff;
+    border-radius: 50%; border: none; transition: all 0.3s; cursor: pointer;
+}
+
+footer button.main-button:hover { background-color: #333; }
+
+/* --- RESPONSIVE --- */
+@media (max-width: 991px) {
+    .contact-page-map { margin-top: 60px; }
+    .contact-form-box { margin-right: 0; margin-bottom: 40px; }
+}
+/* --- TRENDING PAGE SPECIFIC STYLES --- */
+
+/* Page Banner Styling (Used on contact.html and now trending.html) */
+.page-banner.trending-banner {
+    /* Set a consistent style, but with a different background image for variety */
+    background-image: url('assets/banner-page-contact.jpg'); 
+    background-position: center bottom;
+    padding: 180px 0px; /* Keep height consistent with other pages */
+    text-align: center;
+}
+
+.page-banner.trending-banner .header-text h2 {
+    font-size: 50px;
+    font-weight: 800;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+    color: #fff; /* Default color for CHECK TRENDING */
+}
+
+/* Specific styling for the second H2 to make it red */
+.page-banner.trending-banner .header-text .text-custom-red {
+    color: var(--primary-red);
+}
+
+/* Trending Grid/Gallery Section */
+.trending-page-content {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.trending-page-content .container.expanded {
+    max-width: 1400px;
+    padding: 0 15px;
+}
+
+.grid-style {
+    display: grid;
+    /* Basic 3-column layout, flexible and responsive */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.grid-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Ensure images fill their container */
+.grid-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: all 0.5s;
+    /* Use aspect ratio for visual consistency if images aren't all the same size */
+    aspect-ratio: 1/1; 
+}
+
+.grid-thumb:hover img {
+    transform: scale(1.05);
+}
+
+.grid-category {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: flex-start;
+    padding: 20px;
+    /* Consistent dark overlay, adjust opacity if needed */
+    background: rgba(42, 42, 42, 0.4); 
+    transition: all 0.3s;
+}
+
+.grid-category h4 {
+    font-size: 20px;
+    color: #fff;
+    font-weight: 700;
+    text-transform: uppercase;
+    /* Style the text element to stand out slightly on the image */
+    background-color: rgba(0, 0, 0, 0.3); 
+    padding: 5px 10px;
+    border-radius: 3px;
+    margin: 0;
+}
+
+/* Call to Action Bar for Trending Page */
+.call-to-action-trending {
+    background-color: #2a2a2a; /* Dark background from navbar/scrolled header */
+    padding: 40px 0;
+    margin-top: 50px; 
+}
+
+.cta-content-trending {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta-content-trending h3 {
+    color: #fff;
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* Using the primary red button style */
+.cta-content-trending .primary-button-cta {
+    display: inline-block;
+    background-color: var(--primary-red);
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-transform: uppercase;
+    transition: all 0.3s;
+    text-decoration: none;
+}
+
+.cta-content-trending .primary-button-cta:hover {
+    background-color: #f0f0f0;
+    color: #2a2a2a;
+}
+
+/* Responsive adjustment for CTA on small screens */
+@media (max-width: 767px) {
+    .cta-content-trending {
+        flex-direction: column;
+        text-align: center;
+    }
+    .cta-content-trending h3 {
+        margin-bottom: 20px;
+        font-size: 24px;
+    }
+}
+/* --- EXPLORE WORK PAGE SPECIFIC STYLES --- */
+
+/* Page Banner Styling (Reuses .page-banner classes) */
+.page-banner.explore-banner {
+    /* Set a custom background image for the Explore page */
+    background-image: url('assets/banner-page-contact.jpg'); 
+    background-position: center bottom;
+    padding: 180px 0px; 
+}
+
+/* Project Title Area */
+.explore-item-detail {
+    padding-top: 80px;
+    padding-bottom: 80px;
+}
+
+.explore-item-detail .project-title-area {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.explore-item-detail .project-title-area h1 {
+    font-size: 36px;
+    font-weight: 800;
+    color: #2a2a2a;
+    text-transform: uppercase;
+}
+
+/* Project Image and Overlay */
+.project-image-box {
+    position: relative;
+    margin-bottom: 40px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.project-image-box img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Details Overlay at the bottom of the image (Based on 205f01.jpg) */
+.project-details-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    /* Use a semi-transparent blue/dark color from the image */
+    background-color: rgba(39, 71, 104, 0.7); 
+    padding: 20px 40px;
+}
+
+.project-details-overlay ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.project-details-overlay ul li {
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    margin: 5px 0;
+}
+
+.project-details-overlay ul li span {
+    font-weight: 400;
+    display: block;
+}
+
+/* Project Description */
+.project-description-row {
+    margin-bottom: 50px;
+}
+
+.description-content h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: var(--primary-red);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.description-content p {
+    font-size: 15px;
+    color: #7a7a7a;
+    line-height: 28px;
+}
+
+/* Related Projects / Pagination */
+.projects-pagination {
+    background-color: #f4f4f4; /* Light gray background for this strip */
+    padding: 60px 0;
+    margin-top: 40px;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.pagination-item {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+.pagination-item img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.pagination-item:hover img {
+    transform: scale(1.05);
+}
+
+.pagination-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: #fff;
+    padding: 15px;
+}
+
+.pagination-text h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+}
+
+.pagination-text span {
+    font-size: 13px;
+    opacity: 0.8;
+}
+
+/* Call To Action (Specific styling to match 20b17a.jpg) */
+.call-to-action {
+    /* Override existing styles to match the dark green/blue bar from the screenshot */
+    background-color: #274768; /* Dark Blue/Green shade */
+    padding: 60px 0;
+    margin-top: 0;
+}
+
+.call-to-action .cta-content {
+    justify-content: space-around; /* Center items with space */
+    text-align: center;
+}
+
+.call-to-action .cta-content h3 {
+    font-size: 32px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #fff;
+}
+
+/* Button color consistent with other CTAs */
+.call-to-action .main-button a.primary-button-cta {
+    background-color: var(--primary-red);
+    color: #fff;
+}
+
+.call-to-action .main-button a.primary-button-cta:hover {
+    background-color: #f0f0f0;
+    color: #2a2a2a;
+}
+
+
+/* Responsive Adjustments */
+@media (max-width: 991px) {
+    .project-details-overlay ul {
+        justify-content: center;
+    }
+    .project-details-overlay ul li {
+        width: 48%; /* Force two columns on tablets */
+        text-align: center;
+    }
+    .call-to-action .cta-content {
+        flex-direction: column;
+    }
+    .call-to-action .cta-content h3 {
+        margin-bottom: 20px;
+    }
+}
+/* --- ABOUT US PAGE SPECIFIC STYLES --- */
+
+/* Page Banner Styling */
+.page-banner.about-banner {
+    /* Set a custom background image for the About page */
+    background-image: url('assets/banner-page-contact.jpg'); 
+    background-position: center bottom;
+    padding: 180px 0px; 
+    /* The image shows a dark green/blue overlay */
+}
+
+/* Services Cards Section */
+.services-cards {
+    /* The screenshot shows a negative margin pushing this section up to overlap the banner */
+    margin-top: -80px; 
+    position: relative;
+    z-index: 10;
+    padding-bottom: 80px; /* Space between services and next section */
+}
+
+.services-cards .service-item {
+    background-color: #fff;
+    padding: 40px 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.05);
+    height: 100%;
+}
+
+.services-cards .service-item .icon {
+    font-size: 32px;
+    color: var(--primary-red);
+    margin-bottom: 20px;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    border-radius: 50%;
+    background-color: #f4f4f4;
+    margin: 0 auto 20px auto;
+}
+
+.services-cards .service-item h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #2a2a2a;
+    margin: 0;
+}
+
+/* Interior Design / Accordion Section */
+.interior-design-content {
+    padding-top: 60px;
+    padding-bottom: 100px;
+}
+
+/* Left Content Area (Text) */
+.interior-design-content .left-content .section-heading h2 {
+    font-size: 30px;
+    line-height: 42px;
+    margin-bottom: 30px;
+    text-align: left;
+}
+.interior-design-content .left-content p {
+    font-size: 15px;
+    color: #7a7a7a;
+    line-height: 28px;
+    margin-bottom: 20px;
+}
+.interior-design-content .left-content p strong {
+    color: var(--primary-red);
+}
+
+/* Right Content Area (Image and Accordion) */
+.interior-design-content .right-image-box {
+    margin-bottom: 40px;
+    position: relative;
+}
+
+.interior-design-content .right-image-box img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Accordion Styling (FAQ) */
+.accordion-heading-title {
+    font-size: 24px;
+    font-weight: 700;
+    color: #2a2a2a;
+    margin-bottom: 20px;
+}
+
+.accordion-item {
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.accordion-header .accordion-button {
+    background-color: #fff;
+    color: #2a2a2a;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 15px 20px;
+    border-radius: 10px !important;
+    box-shadow: none;
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--primary-red);
+    background-color: #fff;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+    border-color: var(--primary-red);
+}
+
+.accordion-body {
+    padding: 15px 20px 20px 20px;
+    border-top: 1px solid #eee;
+    font-size: 15px;
+    color: #7a7a7a;
+}
+
+/* Testimonials Section */
+.what-they-say {
+    padding: 80px 0;
+    background-color: #f9f9f9; /* Light background for the carousel strip */
+    text-align: center;
+}
+
+.owl-testimonials .item {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    margin: 20px 15px;
+    text-align: left;
+    box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.05);
+    min-height: 320px;
+    position: relative;
+}
+
+.owl-testimonials .quote-icon {
+    position: absolute;
+    top: -20px;
+    right: 20px;
+    font-size: 36px;
+    color: var(--primary-red);
+    opacity: 0.3;
+}
+
+.owl-testimonials .author-info {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.owl-testimonials .author-info img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.owl-testimonials .author-info h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin: 0;
+}
+.owl-testimonials .author-info span {
+    display: block;
+    font-size: 14px;
+    color: #7a7a7a;
+    font-weight: 500;
+    margin-left: 10px;
+}
+
+.owl-testimonials .stars {
+    color: #f5a623; /* Gold/Yellow star color */
+    margin-bottom: 15px;
+}
+
+.owl-testimonials p {
+    font-size: 15px;
+    color: #7a7a7a;
+    line-height: 26px;
+    margin: 0;
+}
+
+/* Owl Carousel Dots Styling */
+.owl-testimonials .owl-dots {
+    text-align: center;
+    margin-top: 30px;
+}
+.owl-testimonials .owl-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #ccc;
+    margin: 0 5px;
+    transition: all 0.3s;
+}
+.owl-testimonials .owl-dot.active {
+    background: var(--primary-red);
+}
+
+
+/* Call to Action (Specific color for this page - Black/Dark Gray) */
+.call-to-action-about {
+    background-color: #2a2a2a; 
+    padding: 60px 0;
+    margin-top: 0;
+}
+
+.call-to-action-about .cta-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.call-to-action-about .cta-content h3 {
+    color: #fff;
+    font-size: 32px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+.call-to-action-about .main-button a.primary-button-cta {
+    background-color: var(--primary-red);
+    color: #fff;
+}
+
+.call-to-action-about .main-button a.primary-button-cta:hover {
+    background-color: #f0f0f0;
+    color: #2a2a2a;
+}
